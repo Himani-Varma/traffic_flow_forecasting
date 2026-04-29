@@ -1,0 +1,15 @@
+torch>=2.0.0
+numpy
+pandas
+h5py
+scikit-learn
+requests
+pyyaml
+matplotlib
+tensorboard
+streamlit>=1.35.0
+plotly
+tables
+openmeteo-requests
+requests-cache
+retry-requests
